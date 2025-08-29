@@ -1,6 +1,3 @@
-# ✨ Full Stack Realtime Chat App ✨
-[Video Tutorial on Youtube](https://youtu.be/ntKkVrQqBYY)
-
 Highlights:
 
 - 🌟 Tech stack: MERN + Socket.io + TailwindCSS + Daisy UI
